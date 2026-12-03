@@ -1,29 +1,35 @@
-<h1 align="center">Hi 👋, I'm <a href="https://varunkhalate.vercel.app/">Varun Khalate</a></h1>
-<h3 align="center"> Product Engineer • Builder</h3>
+## Hi, I'm Varun
 
----
+Frontend-leaning full-stack engineer. Software Engineer at **PayPal**, previously two years on frontend at **Groww** (YC W18). MS in CS from UIC.
 
-## 👨‍💻 About Me  
-- Full-stack developer with strong experience in **React**, **TypeScript**, **JavaScript**, **Python**
-- Passionate about **performance engineering**, **product building**, **DX**, and **shipping user-facing experiences at scale**.  
+I reverse-engineer client-heavy web apps for fun and write up what I find at [varunhnk.com/case-study](https://www.varunhnk.com/case-study).
 
----
+### Work
 
-## 🌱 Featured Open-Source Contributions
+- **PayPal, Software Engineer** (2026–): self-serve reporting with async batch jobs (7,000 entries a month), and Claude Code tooling that cut review cost 21%.
+- **PayPal, SWE Intern** (2025): built *Insights Agent*, a multi-LLM text-to-SQL assistant that cut complaint resolution from 20 to 5 minutes. Co-built *CodeFix*, a multi-agent Java/Maven upgrade tool used by 20+ engineers (4 hours → under 1).
+- **Groww, SDE** (2022–24): owned *Pledge* (25K → 40K daily users), cut Total Blocking Time by 1.7s with Partytown, wrote jscodeshift codemods for a design-system migration.
+- **Gradgoggles, Co-founder** (2020–21): virtual yearbook built during COVID, 1,700+ students and 20,500+ scraps across 3 colleges.
 
-### Treetracker Web Map Client by Greenstand
-The front end of the treetracker web map application - an environmental impact platform that helps track tree planting and forest conservation efforts worldwide.
+### Things I've built
 
-- Enhanced user interface components and user experience
-- Implemented map visualization features
-- Improved application performance and accessibility
-- <a href="https://github.com/antiwork/shortest/pulls?q=is%3Apr+is%3Aclosed+author%3Akhalatevarun">View merged PRs</a>
+| | |
+|---|---|
+| [**Buildman**](https://github.com/khalatevarun/buildman) | AI app builder: a Modal sandbox per user running the OpenCode agent, live preview, git checkpoints, one-click Netlify deploys. [Demo](https://github.com/khalatevarun/buildman#demo) |
+| [**Krypto**](https://github.com/khalatevarun/krypto) | Terminal coding agent written from scratch in Python: streaming tool-calling loop, 12 tools, MCP, subagents, context compaction |
+| [**react-filejump**](https://github.com/khalatevarun/react-filejump) | npm package: Alt+Click a React element to open its source file in your editor |
+| [**Base**](https://github.com/khalatevarun/base) | A small deployment platform built to learn how code gets from a repo to users |
 
+### Case studies
 
+- [Why Polymarket's sports page freezes for 2–3 seconds](https://www.varunhnk.com/case-study): an O(n²) reduce and 44MB of closed events on every load
+- [Rebuilding Modal's useSWR in React](https://www.varunhnk.com/blog/building-useswr-from-scratch) after reading their source maps
 
-### Shortest by Antiwork
-AI-powered natural language end-to-end testing framework that simplifies the testing process by using AI to understand and execute test instructions written in plain English.
+### Open source
 
-- Enhanced AI test execution capabilities
-- Won $1,100 in bounties for solving critical issues and implementing valuable features
-- <a href="https://github.com/Greenstand/treetracker-web-map-client/pulls?q=is%3Apr+author%3Akhalatevarun+is%3Aclosed">View merged PRs</a>
+- [**Shortest**](https://github.com/antiwork/shortest) (Antiwork): [12 merged PRs](https://github.com/antiwork/shortest/pulls?q=is%3Apr+is%3Amerged+author%3Akhalatevarun), $1,100 in bounties. CLI workflows, selective test runs, token-usage reporting.
+- [**Treetracker Web Map Client**](https://github.com/Greenstand/treetracker-web-map-client) (Greenstand): top 10 contributor, [30+ PRs](https://github.com/Greenstand/treetracker-web-map-client/pulls?q=is%3Apr+author%3Akhalatevarun+is%3Aclosed).
+
+1st place at the Agentic AI Hackathon with Google Cloud (Chicago, 2025). Other hackathon builds at [varunhnk.com/hackathons](https://www.varunhnk.com/hackathons).
+
+[Portfolio](https://www.varunhnk.com) · [LinkedIn](https://www.linkedin.com/in/varun-khalate/) · [X](https://x.com/varunhnk) · [Blog](https://www.varunhnk.com/blog)
