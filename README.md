@@ -6,9 +6,10 @@ I reverse-engineer client-heavy web apps for fun and write up what I find at [va
 
 ### Work
 
-- **PayPal**, Software Engineer (2026–)
+- **PayPal**, Software Engineer (2026–): Customer Services org, building AI workflows to automate complaint resolution.
 - **PayPal**, SWE Intern (2025): Customer Services org. Built Insights Agent, co-built CodeFix.
-- **Groww**, SDE (2022–24): built Pledge.
+- **Groww**, SDE (2022–24): built basket orders, reports and Pledge on the web app.
+- **Groww**, SDE Intern (2022): built the top intraday stocks page for SEO and the buyback order flow.
 - **Gradgoggles**, Co-founder (2020–21): a virtual yearbook for graduating students.
 
 ### Things I've built
