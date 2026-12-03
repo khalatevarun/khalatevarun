@@ -1,6 +1,6 @@
 ## Hi, I'm Varun
 
-Frontend-leaning full-stack engineer. Software Engineer at **PayPal**, previously two years on frontend at **Groww** (YC W18). MS in CS from UIC.
+Software Engineer at **PayPal**, previously two years at **Groww** (YC W18). MS in CS from UIC.
 
 I reverse-engineer client-heavy web apps for fun and write up what I find at [varunhnk.com/case-study](https://www.varunhnk.com/case-study).
 
