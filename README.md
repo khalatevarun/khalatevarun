@@ -6,10 +6,11 @@ I reverse-engineer client-heavy web apps for fun and write up what I find at [va
 
 ### Work
 
-- **PayPal, Software Engineer** (2026–): self-serve reporting with async batch jobs (7,000 entries a month), and Claude Code tooling that cut review cost 21%.
-- **PayPal, SWE Intern** (2025): built *Insights Agent*, a multi-LLM text-to-SQL assistant that cut complaint resolution from 20 to 5 minutes. Co-built *CodeFix*, a multi-agent Java/Maven upgrade tool used by 20+ engineers (4 hours → under 1).
-- **Groww, SDE** (2022–24): owned *Pledge* (25K → 40K daily users), cut Total Blocking Time by 1.7s with Partytown, wrote jscodeshift codemods for a design-system migration.
-- **Gradgoggles, Co-founder** (2020–21): virtual yearbook built during COVID, 1,700+ students and 20,500+ scraps across 3 colleges.
+- **PayPal**, Software Engineer (2026–)
+- **PayPal**, SWE Intern (2025): Customer Services org. Built Insights Agent, co-built CodeFix.
+- **University of Illinois Chicago**, Graduate Assistant (2024–26): Student Affairs Technology, CTA U-PASS app.
+- **Groww**, SDE (2022–24): built Pledge.
+- **Gradgoggles**, Co-founder (2020–21): a virtual yearbook for graduating students.
 
 ### Things I've built
 
