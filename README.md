@@ -1,6 +1,6 @@
 ## Hi, I'm Varun
 
-Software Engineer at **PayPal**, previously two years at **Groww** (YC W18). MS in CS from UIC.
+Software Engineer at **PayPal**, previously two years at **Groww** (YC W18). MS in CS from UIC, where I was a graduate assistant on the CTA U-PASS app.
 
 I reverse-engineer client-heavy web apps for fun and write up what I find at [varunhnk.com/case-study](https://www.varunhnk.com/case-study).
 
@@ -8,7 +8,6 @@ I reverse-engineer client-heavy web apps for fun and write up what I find at [va
 
 - **PayPal**, Software Engineer (2026–)
 - **PayPal**, SWE Intern (2025): Customer Services org. Built Insights Agent, co-built CodeFix.
-- **University of Illinois Chicago**, Graduate Assistant (2024–26): Student Affairs Technology, CTA U-PASS app.
 - **Groww**, SDE (2022–24): built Pledge.
 - **Gradgoggles**, Co-founder (2020–21): a virtual yearbook for graduating students.
 
