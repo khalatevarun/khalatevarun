@@ -1,6 +1,6 @@
 ## Hi, I'm Varun
 
-Software Engineer at **PayPal**, previously two years at **Groww** (YC W18). MS in CS from UIC, where I was a graduate assistant on the CTA U-PASS app.
+Software Engineer at **PayPal**, previously two years at **Groww** (YC W18). 
 
 I reverse-engineer client-heavy web apps for fun and write up what I find at [varunhnk.com/case-study](https://www.varunhnk.com/case-study).
 
